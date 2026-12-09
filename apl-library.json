@@ -1,20 +1,20 @@
 {
-  "name": "t61codec",
-  "package": "t61codec",
-  "version": "1.0.0",
-  "title": "مكتبة t61codec — مكتبة t61codec للغة APL للغة APL",
-  "description": "مكتبة t61codec للغة APL. كلمات عربية للغة APL تلف حزمة t61codec.",
-  "entry": "t61codec_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "t61codec"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "t61codec"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-t61codec"
+ "name": "t61codec",
+ "package": "t61codec",
+ "version": "1.0.0",
+ "title": "مكتبة t61codec للغة APL",
+ "description": "مكتبة t61codec للغة APL. كلمات عربية للغة APL تلف حزمة t61codec.",
+ "entry": "t61codec_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "t61codec"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "t61codec"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-t61codec"
 }
